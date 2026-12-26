@@ -63,7 +63,7 @@ const DU_AN = [
     category: "Công cụ AI",
     technology: "Claude",
     status: "Đang phát triển",
-    url: "https://claude.ai/artifact/Xm9YCC2r7q8iUur3gXC3MC",
+    url: "https://doi-chieu-nghi-quyet.samlequynh.workers.dev/thu-vien-prompt",
     accent: "purple",
   },
   {

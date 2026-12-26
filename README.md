@@ -13,7 +13,7 @@ Trang tổng hợp các dự án số của Lục Hồng Kỳ: tóm tắt, công
 | 3 | Thống kê giải ngân MTQG | https://giainganmtqg.pages.dev/ | [giainganmtqg](https://github.com/luchongky/giainganmtqg) |
 | 4 | Bản tin thu chi | https://luchongky.github.io/bantinthuchi/ | [bantinthuchi](https://github.com/luchongky/bantinthuchi) |
 | 5 | Tra cứu dự thảo văn bản | https://luchongky.github.io/DuThaoScraper/ | [DuThaoScraper](https://github.com/luchongky/DuThaoScraper) |
-| 6 | Thư viện Prompt Ngân sách | https://claude.ai/artifact/Xm9YCC2r7q8iUur3gXC3MC | |
+| 6 | Thư viện Prompt Ngân sách (cần mã truy cập) | https://doi-chieu-nghi-quyet.samlequynh.workers.dev/thu-vien-prompt | |
 | 7 | Đối chiếu nghị quyết dự toán xã | https://doi-chieu-nghi-quyet.samlequynh.workers.dev/ | Kho riêng tư |
 
 ## Thêm hoặc sửa một dự án
